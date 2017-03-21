@@ -1,6 +1,6 @@
 # The Web Content Accessibility Guidelines (WCAG) Notes
 
-[What is WCAG](WCAG)
+[What is WCAG?](What-is-WCAG)
 
 ## 1. [Perceivable](Perceivable)
 ### 1.1 Text Alternatives
