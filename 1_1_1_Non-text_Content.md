@@ -1,0 +1,1 @@
+Provide a text description for images, and make sure the description serves the same purpose as the image
