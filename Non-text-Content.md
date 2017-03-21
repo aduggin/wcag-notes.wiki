@@ -35,7 +35,7 @@ Provide text alternatives for any non-text content
 * The image is missing at alt attribute
 
 ## Resources
+* [Understanding Success Criteria 1.1.1 (Non-text Content)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
+* [How to Meet WCAG 2.0 - Text alternatives](https://www.w3.org/WAI/WCAG20/quickref/#text-equiv)
 * For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
 * The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
-* [How to Meet WCAG 2.0 - Text alternatives]()
-* [W3C Resources on Alternative Text for Images](https://www.w3.org/WAI/alt/#resources)
