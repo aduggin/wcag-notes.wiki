@@ -2,7 +2,7 @@
 
 ## 1. [Perceivable](Perceivable)
 ### 1.1 Text Alternatives
-* 1.1.1 [[Non-text Content|Non-text_Content]] - A
+* 1.1.1 [[Non-text Content|Non-text-Content]] - A
 
 ### 1.2 Time-based Media
 * 1.2.1 Audio-only and Video-only (Prerecorded) - A
