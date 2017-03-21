@@ -18,9 +18,6 @@ Provide text alternatives for any non-text content
 * All images, form image buttons, and image map hot spots have appropriate, equivalent alternative text.
 * Images that do not convey content, are decorative, or contain content that is already conveyed in text are given null alt text (alt="") or implemented as CSS backgrounds. All linked images have descriptive alternative text.
 * Equivalent alternatives to complex images are provided in context or on a separate (linked and/or referenced via longdesc) page.
-* Form buttons have a descriptive value.
-* Form inputs have associated text labels.
-* Embedded multimedia is identified via accessible text.
 
 ## Don't / Barriers
 
@@ -39,3 +36,4 @@ Provide text alternatives for any non-text content
 * [How to Meet WCAG 2.0 - Text alternatives](https://www.w3.org/WAI/WCAG20/quickref/#text-equiv)
 * For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
 * The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
+* [How to create an accessible infographic](http://www.accessiq.org/create/content/how-to-create-an-accessible-infographic)
