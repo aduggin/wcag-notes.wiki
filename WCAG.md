@@ -1,0 +1,2 @@
+* [Access IQ: Web Content Accessibility Guidelines (WCAG)](http://www.accessiq.org/content/web-content-accessibility-guidelines-wcag)
+* [Leonie: Understanding WCAG 2.0](https://github.com/alphagov/accessibility-guidance/blob/master/wcag.md)
