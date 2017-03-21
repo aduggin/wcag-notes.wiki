@@ -2,7 +2,7 @@
 
 ## 1. [Perceivable](Perceivable)
 ### 1.1 Text Alternatives
-#### [1.1.1 Non-text Content](1 1 1 Non-text Content) - A
+#### [[1.1.1 Non-text Content|1_1_1_Non-text_Content]] - A
 Provide a text description for images, and make sure the description serves the same purpose as the image
 
 ### 1.2 Time-based Media
