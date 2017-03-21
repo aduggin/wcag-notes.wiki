@@ -37,3 +37,4 @@ Provide text alternatives for any non-text content
 * For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
 * The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
 * [How to create an accessible infographic](http://www.accessiq.org/create/content/how-to-create-an-accessible-infographic)
+* [RGAA 3 Images](http://disic.github.io/rgaa_referentiel_en/criteria.html#images)
