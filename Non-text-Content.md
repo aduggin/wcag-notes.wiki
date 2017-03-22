@@ -38,3 +38,5 @@ Provide text alternatives for any non-text content
 * The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
 * [How to create an accessible infographic](http://www.accessiq.org/create/content/how-to-create-an-accessible-infographic)
 * [RGAA 3 Images](http://disic.github.io/rgaa_referentiel_en/criteria.html#images)
+* [BBC Alternatives for non-text content](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/mobile/text-equivalents/alternatives-for-non-text-content)
+* [BBC Background images](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/mobile/images/background-images)
